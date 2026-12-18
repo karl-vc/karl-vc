@@ -1,37 +1,37 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Vishul Chauhan · Data & AI Engineer" width="100%" />
+  <img src="assets/header.svg?v=impact" alt="Vishul Chauhan · Data & AI Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=00E5FF&center=true&vCenter=true&width=760&lines=%3E+Building+data+pipelines+teams+can+trust;%3E+GCP+%C2%B7+BigQuery+%C2%B7+Airflow+%C2%B7+Dataflow+%C2%B7+DLP;%3E+RAG+that+cites+its+sources.+No+guessing.;%3E+Scrapers+that+don't+get+blocked;%3E+Available+for+freelance+missions" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=FF2BD6&center=true&vCenter=true&width=760&lines=%3E+Building+data+pipelines+teams+can+trust;%3E+GCP+%C2%B7+BigQuery+%C2%B7+Airflow+%C2%B7+Dataflow+%C2%B7+DLP;%3E+RAG+that+cites+its+sources.+No+guessing.;%3E+Scrapers+that+don't+get+blocked;%3E+Available+for+freelance+missions" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <a href="https://www.upwork.com/freelancers/~01a64a4438e70739ed"><img src="https://img.shields.io/badge/HIRE_ME-UPWORK-3dffc5?style=for-the-badge&logo=upwork&logoColor=3dffc5&labelColor=04080f" alt="Hire me on Upwork" /></a>
-  <a href="https://chatcv.duckdns.org/"><img src="https://img.shields.io/badge/ASK_MY_CV-CHATCV_LIVE-00e5ff?style=for-the-badge&logo=openai&logoColor=00e5ff&labelColor=04080f" alt="ChatCV live demo" /></a>
-  <img src="https://komarev.com/ghpvc/?username=karl-vc&style=for-the-badge&color=00e5ff&label=VISITORS" alt="Profile views" />
+  <a href="https://www.upwork.com/freelancers/~01a64a4438e70739ed"><img src="https://img.shields.io/badge/HIRE_ME-UPWORK-ff2bd6?style=for-the-badge&logo=upwork&logoColor=ff2bd6&labelColor=030007" alt="Hire me on Upwork" /></a>
+  <a href="https://chatcv.duckdns.org/"><img src="https://img.shields.io/badge/ASK_MY_CV-CHATCV_LIVE-00f0ff?style=for-the-badge&logo=openai&logoColor=00f0ff&labelColor=030007" alt="ChatCV live demo" /></a>
+  <img src="https://komarev.com/ghpvc/?username=karl-vc&style=for-the-badge&color=b026ff&label=VISITORS" alt="Profile views" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=impact" width="100%" alt="" />
 
-### ⚡ SYSTEM BOOT
+### ⚡ SYSTEM OVERRIDE
 
 <p align="center">
-  <img src="assets/boot.svg" alt="Boot sequence: data core, GCP modules, PII shield, RAG engine and scrapers online" width="100%" />
+  <img src="assets/override.svg?v=impact" alt="System override: data core, GCP modules, PII shield, RAG engine and scraper swarm online" width="100%" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=impact" width="100%" alt="" />
 
 ### 🛰️ MISSION MODULES
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/karlvc-projects/airflow-bigquery-feed-pipeline"><img src="assets/card-airflow-bigquery-feed-pipeline.svg" alt="airflow-bigquery-feed-pipeline" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/karlvc-projects/bigquery-pii-masking"><img src="assets/card-bigquery-pii-masking.svg" alt="bigquery-pii-masking" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/karlvc-projects/airflow-bigquery-feed-pipeline"><img src="assets/card-airflow-bigquery-feed-pipeline.svg?v=impact" alt="airflow-bigquery-feed-pipeline" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/karlvc-projects/bigquery-pii-masking"><img src="assets/card-bigquery-pii-masking.svg?v=impact" alt="bigquery-pii-masking" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/karlvc-projects/polite-async-scraper"><img src="assets/card-polite-async-scraper.svg" alt="polite-async-scraper" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/karlvc-projects/rag-docs-assistant"><img src="assets/card-rag-docs-assistant.svg" alt="rag-docs-assistant" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/karlvc-projects/polite-async-scraper"><img src="assets/card-polite-async-scraper.svg?v=impact" alt="polite-async-scraper" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/karlvc-projects/rag-docs-assistant"><img src="assets/card-rag-docs-assistant.svg?v=impact" alt="rag-docs-assistant" width="100%" /></a></td>
   </tr>
 </table>
 
@@ -39,7 +39,7 @@
   🛸 <b>Live:</b> <a href="https://chatcv.duckdns.org/">ChatCV</a>, my portfolio site with a RAG chatbot you can question about my experience
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=impact" width="100%" alt="" />
 
 ### 🧠 FIELD RECORD
 
@@ -54,55 +54,27 @@ missions:
 doctrine:    "Study the data before you feed it to AI. Validate it. Ask what story it tells."
 ```
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=impact" width="100%" alt="" />
 
 ### 🧬 TECH ARSENAL
 
-<table align="center">
-  <tr>
-    <td align="center"><b>DATA CORE</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,postgres,mysql,redis&theme=dark" /><br/>
-      <img src="https://img.shields.io/badge/BigQuery-04080f?style=flat-square&logo=googlebigquery&logoColor=00e5ff" />
-      <img src="https://img.shields.io/badge/Airflow-04080f?style=flat-square&logo=apacheairflow&logoColor=00e5ff" />
-      <img src="https://img.shields.io/badge/PySpark-04080f?style=flat-square&logo=apachespark&logoColor=00e5ff" />
-      <img src="https://img.shields.io/badge/SQL-04080f?style=flat-square&logo=databricks&logoColor=00e5ff" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>CLOUD</b></td>
-    <td><img src="https://skillicons.dev/icons?i=gcp,aws,docker,terraform,linux&theme=dark" /><br/>
-      <img src="https://img.shields.io/badge/Cloud_Composer-04080f?style=flat-square&logo=googlecloud&logoColor=00e5ff" />
-      <img src="https://img.shields.io/badge/Dataflow-04080f?style=flat-square&logo=googlecloud&logoColor=00e5ff" />
-      <img src="https://img.shields.io/badge/Cloud_DLP-04080f?style=flat-square&logo=googlecloud&logoColor=3dffc5" />
-      <img src="https://img.shields.io/badge/Lambda_·_SQS-04080f?style=flat-square&logo=awslambda&logoColor=00e5ff" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>AI</b></td>
-    <td><img src="https://img.shields.io/badge/OpenAI_API-04080f?style=flat-square&logo=openai&logoColor=00e5ff" />
-      <img src="https://img.shields.io/badge/RAG-04080f?style=flat-square&logo=databricks&logoColor=3dffc5" />
-      <img src="https://img.shields.io/badge/pgvector-04080f?style=flat-square&logo=postgresql&logoColor=00e5ff" />
-      <img src="https://img.shields.io/badge/n8n-04080f?style=flat-square&logo=n8n&logoColor=00e5ff" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>AUTOMATION<br/>& BACKEND</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,django,flask,githubactions,git&theme=dark" /><br/>
-      <img src="https://img.shields.io/badge/Selenium_RPA-04080f?style=flat-square&logo=selenium&logoColor=3dffc5" />
-      <img src="https://img.shields.io/badge/asyncio_·_httpx-04080f?style=flat-square&logo=python&logoColor=00e5ff" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/arsenal.svg?v=impact" alt="Tech arsenal: Python, SQL, BigQuery, Airflow, PySpark, Pub/Sub, Dataflow, Cloud Composer, Cloud DLP, GCS, AWS Lambda, SQS, Docker, Terraform, OpenAI API, RAG, pgvector, n8n, FastAPI, Django, PostgreSQL, Selenium RPA, asyncio, GitHub Actions" width="100%" />
+</p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="assets/divider.svg?v=impact" width="100%" alt="" />
 
 ### 📡 TELEMETRY
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karl-vc&show_icons=true&hide_rank=true&count_private=true&title_color=00e5ff&icon_color=3dffc5&text_color=d7f6ff&bg_color=04080f&border_color=0d2637&custom_title=SYSTEM%20TELEMETRY" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=karl-vc&background=04080F&border=0D2637&ring=00E5FF&fire=3DFFC5&currStreakNum=D7F6FF&sideNums=D7F6FF&currStreakLabel=00E5FF&sideLabels=6F93A6&dates=6F93A6&stroke=0D2637" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karl-vc&show_icons=true&hide_rank=true&count_private=true&title_color=ff2bd6&icon_color=00f0ff&text_color=f5ecff&bg_color=030007&border_color=3a0d5c&custom_title=SYSTEM%20TELEMETRY" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=karl-vc&background=030007&border=3A0D5C&ring=FF2BD6&fire=FF7A18&currStreakNum=F5ECFF&sideNums=F5ECFF&currStreakLabel=00F0FF&sideLabels=8B7AA8&dates=8B7AA8&stroke=3A0D5C" alt="GitHub streak" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/karl-vc/karl-vc/output/snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/karl-vc/karl-vc/output/snake-hud.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/karl-vc/karl-vc/output/snake-impact.svg" />
   </picture>
 </p>
 
@@ -111,6 +83,6 @@ doctrine:    "Study the data before you feed it to AI. Validate it. Ask what sto
   <a href="https://www.upwork.com/freelancers/~01a64a4438e70739ed">Open a channel on Upwork</a>: one line about it, and I'll reply with how I'd approach it.
 </p>
 
-<img src="assets/footer.svg" width="100%" alt="End of transmission" />
+<img src="assets/footer.svg?v=impact" width="100%" alt="Signal end" />
 
-<!-- HUD artwork is generated by scripts/build_assets.py -->
+<!-- All artwork is generated by scripts/build_assets.py -->

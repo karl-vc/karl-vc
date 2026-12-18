@@ -1,23 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34" role="img" aria-label="divider"><title>divider</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="divider"><title>divider</title>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#04080f"/><stop offset="1" stop-color="#0a1a2c"/>
+  <radialGradient id="space" cx="25%" cy="45%" r="90%">
+    <stop offset="0" stop-color="#2a0548"/><stop offset="0.45" stop-color="#14022a"/>
+    <stop offset="1" stop-color="#030007"/>
+  </radialGradient>
+  <radialGradient id="core" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.18" stop-color="#ffd6fb"/>
+    <stop offset="0.42" stop-color="#ff2bd6"/><stop offset="0.72" stop-color="#b026ff" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#b026ff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="impact" cx="50%" cy="100%" r="60%">
+    <stop offset="0" stop-color="#ff7a18" stop-opacity="0.75"/>
+    <stop offset="0.35" stop-color="#ff2d55" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#ff2d55" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
+    <stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/>
+  </radialGradient>
+  <linearGradient id="meteor" x1="1" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff7a18" stop-opacity="0"/><stop offset="0.8" stop-color="#ff7a18"/>
+    <stop offset="1" stop-color="#fff"/>
   </linearGradient>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-    <path d="M28 0H0V28" fill="none" stroke="#0d2637" stroke-width="1"/>
+  <linearGradient id="beam" x1="0" x2="1">
+    <stop offset="0" stop-color="#ff2bd6" stop-opacity="0"/><stop offset="0.2" stop-color="#ff2bd6"/>
+    <stop offset="0.8" stop-color="#00f0ff"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" x2="1">
+    <stop offset="0" stop-color="#b026ff"/><stop offset="0.6" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00f0ff"/>
+  </linearGradient>
+  <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#ffffff" opacity="0.035"/>
   </pattern>
-  <linearGradient id="scan" x1="0" x2="0" y1="0" y2="1">
-    <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/>
-    <stop offset="1" stop-color="#00e5ff" stop-opacity="0.28"/>
-  </linearGradient>
-  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-    <feGaussianBlur stdDeviation="2.6" result="b"/>
-    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="10" stroke="#b026ff" stroke-opacity="0.08" stroke-width="2"/>
+  </pattern>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="8"/>
   </filter>
 </defs>
-<path d="M0 17H470l12-10h236l12 10H1200" fill="none" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="1.5"/>
-<circle r="4" fill="#00e5ff" filter="url(#glow)">
-  <animateMotion dur="4s" repeatCount="indefinite" path="M0 17H470l12-10h236l12 10H1200"/>
-</circle>
-<g fill="#00e5ff" opacity="0.8"><rect x="596" y="3" width="8" height="8" transform="rotate(45 600 7)"/></g>
+<path d="M0 20H480l14-12h212l14 12H1200" fill="none" stroke="url(#beam)" stroke-width="1.6" opacity="0.7"/>
+<g filter="url(#glow)">
+  <circle r="5" fill="#fff"><animateMotion dur="3s" repeatCount="indefinite" path="M0 20H480l14-12h212l14 12H1200"/></circle>
+  <circle r="9" fill="#ff2bd6" opacity="0.5"><animateMotion dur="3s" begin="0.06s" repeatCount="indefinite"
+    path="M0 20H480l14-12h212l14 12H1200"/></circle>
+</g>
+<rect x="592" y="2" width="16" height="16" fill="none" stroke="#00f0ff" stroke-width="2"
+  transform="rotate(45 600 10)" filter="url(#glow)">
+  <animate attributeName="stroke" values="#00f0ff;#ff2bd6;#00f0ff" dur="2s" repeatCount="indefinite"/></rect>
+<circle cx="540" cy="8" r="1.6" fill="#ff7a18" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="cy" values="8;-6" dur="1.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="580" cy="10" r="1.6" fill="#ff7a18" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="cy" values="10;-4" dur="1.2s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="625" cy="9" r="1.6" fill="#ff7a18" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="cy" values="9;-5" dur="1.2s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="670" cy="8" r="1.6" fill="#ff7a18" opacity="0"><animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.8999999999999999s" repeatCount="indefinite"/><animate attributeName="cy" values="8;-6" dur="1.2s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle>
 </svg>
