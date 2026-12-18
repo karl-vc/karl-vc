@@ -1,11 +1,13 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Vishul%20Chauhan&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Data%20%26%20AI%20Engineer%20%E2%80%A2%20GCP%20%E2%80%A2%20Airflow%20%E2%80%A2%20BigQuery%20%E2%80%A2%20RAG&descAlignY=58&descSize=16&animation=fadeIn" alt="Vishul Chauhan" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=170&section=header&text=Vishul%20Chauhan&fontSize=46&fontColor=ffffff&fontAlignY=40" alt="Vishul Chauhan" width="100%" />
 </p>
+
+<h3 align="center">Data &amp; AI Engineer · GCP · Airflow · BigQuery · RAG</h3>
 
 <p align="center">
   <a href="https://github.com/karl-vc">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=4FC3F7&center=true&vCenter=true&width=620&lines=I+build+data+pipelines+teams+can+trust;Production+GCP%3A+BigQuery+%C2%B7+Composer+%C2%B7+Dataflow+%C2%B7+DLP;RAG+apps+that+cite+their+sources;Scrapers+that+don't+get+blocked;Open+to+freelance+projects+%E2%9C%85" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=4FC3F7&center=true&vCenter=true&width=760&lines=I+build+data+pipelines+teams+can+trust;GCP%3A+BigQuery+%C2%B7+Airflow+%C2%B7+Dataflow+%C2%B7+DLP;RAG+apps+that+cite+their+sources;Scrapers+that+don't+get+blocked;Open+to+freelance+projects+%E2%9C%85" alt="Typing intro" />
   </a>
 </p>
 
@@ -63,13 +65,10 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karl-vc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karl-vc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=karl-vc&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karl-vc&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
 
 <!-- Contribution snake (generated twice a day by .github/workflows/snake.yml) -->
 <p align="center">
