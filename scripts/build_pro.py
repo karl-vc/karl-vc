@@ -194,7 +194,7 @@ def header():
     cx = x
     for s, dot, col in (
         ("AVAILABLE FOR FREELANCE", AMBER, TEXT),
-        ("GURUGRAM, IN · UTC+05:30", None, SUB),
+        ("CHANDIGARH, IN · UTC+05:30", None, SUB),
         ("GCP · BIGQUERY · AIRFLOW · DLP", None, SUB),
     ):
         c, w = chip(cx, 310, s, col, dot=dot)
