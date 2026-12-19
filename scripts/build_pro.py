@@ -100,13 +100,15 @@ def status_dot(cx, cy, color=GREEN, r=4):
 
 
 def chip(x, y, s, color=SUB, border=LINE2, dot=None, pad=12, h=26, size=11):
-    w = int(len(s) * size * 0.62) + pad * 2 + (14 if dot else 0)
+    w = int(len(s) * size * 0.74) + pad * 2 + (14 if dot else 0)
     out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{h // 2}" fill="{PANEL2}" stroke="{border}"/>'
     tx = x + pad
     if dot:
         out += f'<circle cx="{x + pad + 3}" cy="{y + h / 2}" r="3.5" fill="{dot}"><animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/></circle>'
         tx += 14
-    out += label(tx, y + h / 2 + size * 0.36, s, size=size, fill=color, ls=1.1)
+    tl = w - (tx - x) - pad
+    out += (f'<text x="{tx}" y="{y + h / 2 + size * 0.36}" font-family="{MONO}" font-size="{size}" font-weight="600" '
+            f'fill="{color}" textLength="{tl}" lengthAdjust="spacing">{escape(s)}</text>')
     return out, w
 
 
