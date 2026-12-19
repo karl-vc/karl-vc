@@ -1,88 +1,57 @@
-<p align="center">
-  <img src="assets/header.svg?v=impact" alt="Vishul Chauhan · Data & AI Engineer" width="100%" />
-</p>
+<a href="https://www.linkedin.com/in/vishul-chauhan"><img src="assets/pro/header.svg" alt="Vishul Chauhan, Data & AI Engineer. Built the data platform for an SMBC-backed US digital bank." width="100%" /></a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=800&color=FF2BD6&center=true&vCenter=true&width=760&lines=%3E+Building+data+pipelines+teams+can+trust;%3E+GCP+%C2%B7+BigQuery+%C2%B7+Airflow+%C2%B7+Dataflow+%C2%B7+DLP;%3E+RAG+that+cites+its+sources.+No+guessing.;%3E+Scrapers+that+don't+get+blocked;%3E+Available+for+freelance+missions" alt="Typing intro" />
+  <a href="https://www.linkedin.com/in/vishul-chauhan"><img src="https://img.shields.io/badge/LinkedIn-vishul--chauhan-0f151c?style=flat-square&logo=linkedin&logoColor=5ec8e5&labelColor=0a0e13" alt="LinkedIn" /></a>
+  <a href="https://www.upwork.com/freelancers/~01a64a4438e70739ed"><img src="https://img.shields.io/badge/Upwork-Hire_for_a_project-0f151c?style=flat-square&logo=upwork&logoColor=5ec8e5&labelColor=0a0e13" alt="Upwork" /></a>
+  <a href="https://chatcv.duckdns.org/"><img src="https://img.shields.io/badge/ChatCV-Ask_my_CV_(live_RAG)-0f151c?style=flat-square&logo=openai&logoColor=5ec8e5&labelColor=0a0e13" alt="ChatCV live demo" /></a>
 </p>
 
-<p align="center">
-  <a href="https://www.upwork.com/freelancers/~01a64a4438e70739ed"><img src="https://img.shields.io/badge/HIRE_ME-UPWORK-ff2bd6?style=for-the-badge&logo=upwork&logoColor=ff2bd6&labelColor=030007" alt="Hire me on Upwork" /></a>
-  <a href="https://chatcv.duckdns.org/"><img src="https://img.shields.io/badge/ASK_MY_CV-CHATCV_LIVE-00f0ff?style=for-the-badge&logo=openai&logoColor=00f0ff&labelColor=030007" alt="ChatCV live demo" /></a>
-  <img src="https://komarev.com/ghpvc/?username=karl-vc&style=for-the-badge&color=b026ff&label=VISITORS" alt="Profile views" />
-</p>
+<br/>
 
-<img src="assets/divider.svg?v=impact" width="100%" alt="" />
+<img src="assets/pro/s01.svg" alt="01 Impact" width="100%" />
 
-### ⚡ SYSTEM OVERRIDE
+<img src="assets/pro/metrics.svg" alt="Impact: warehouse growing by TBs per month at an SMBC-backed US digital bank; PII protected in 3 layers (Cloud DLP, masking, IAM); claims bots across 6–8 insurer portals; led a team of 5" width="100%" />
 
-<p align="center">
-  <img src="assets/override.svg?v=impact" alt="System override: data core, GCP modules, PII shield, RAG engine and scraper swarm online" width="100%" />
-</p>
+<br/>
 
-<img src="assets/divider.svg?v=impact" width="100%" alt="" />
+<img src="assets/pro/s02.svg" alt="02 How I build" width="100%" />
 
-### 🛰️ MISSION MODULES
+<img src="assets/pro/architecture.svg" alt="Reference architecture: sources, GCS landing, Cloud Composer orchestration, Cloud DLP protection, BigQuery warehouse with policy-tag masking, serving reporting, ML and RAG" width="100%" />
+
+> **Principle:** study the data before you hand it to AI. Validate it, reconcile it, ask what story it tells. Pipelines are judged by the morning nobody had to check them.
+
+<br/>
+
+<img src="assets/pro/s03.svg" alt="03 Selected work" width="100%" />
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/karlvc-projects/airflow-bigquery-feed-pipeline"><img src="assets/card-airflow-bigquery-feed-pipeline.svg?v=impact" alt="airflow-bigquery-feed-pipeline" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/karlvc-projects/bigquery-pii-masking"><img src="assets/card-bigquery-pii-masking.svg?v=impact" alt="bigquery-pii-masking" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/karlvc-projects/airflow-bigquery-feed-pipeline"><img src="assets/pro/card-airflow-bigquery-feed-pipeline.svg" alt="airflow-bigquery-feed-pipeline: config-driven feed ingestion framework for GCS to BigQuery" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/karlvc-projects/bigquery-pii-masking"><img src="assets/pro/card-bigquery-pii-masking.svg" alt="bigquery-pii-masking: column-level PII masking as code with Terraform and Cloud DLP" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/karlvc-projects/polite-async-scraper"><img src="assets/card-polite-async-scraper.svg?v=impact" alt="polite-async-scraper" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/karlvc-projects/rag-docs-assistant"><img src="assets/card-rag-docs-assistant.svg?v=impact" alt="rag-docs-assistant" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/karlvc-projects/polite-async-scraper"><img src="assets/pro/card-polite-async-scraper.svg" alt="polite-async-scraper: resumable, rate-limited async crawler" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/karlvc-projects/rag-docs-assistant"><img src="assets/pro/card-rag-docs-assistant.svg" alt="rag-docs-assistant: RAG with citations and a retrieval eval in CI" width="100%" /></a></td>
   </tr>
 </table>
 
-<p align="center">
-  🛸 <b>Live:</b> <a href="https://chatcv.duckdns.org/">ChatCV</a>, my portfolio site with a RAG chatbot you can question about my experience
-</p>
+<br/>
 
-<img src="assets/divider.svg?v=impact" width="100%" alt="" />
+<img src="assets/pro/s04.svg" alt="04 Toolkit" width="100%" />
 
-### 🧠 FIELD RECORD
+<img src="assets/pro/stack.svg" alt="Toolkit: BigQuery, Cloud Composer/Airflow, Dataflow, Pub/Sub, GCS, PySpark; Cloud DLP, IAM, Terraform, Docker, GitHub Actions, AWS Lambda/SQS, Cloud Run; Python, FastAPI, Django, PostgreSQL/pgvector, OpenAI API/RAG, BigQuery ML, n8n; asyncio, Selenium RPA, data quality, Splunk, pytest" width="100%" />
 
-```yaml
-operator:    Vishul Chauhan · Data & AI Engineer · 4+ yrs · IST (+05:30)
-missions:
-  - fintech:   data platform for an SMBC-backed US digital bank
-               lake → transform → BigQuery → reporting · warehouse growing by TBs/month
-               PII: Cloud DLP + role-based column masking + IAM on buckets/datasets
-  - insurtech: claims-filing bots built from scratch · 6–8 insurer portals
-               Python + Selenium on AWS Lambda · 100–200+ claims/day · led a 5-person team
-doctrine:    "Study the data before you feed it to AI. Validate it. Ask what story it tells."
-```
+<br/>
 
-<img src="assets/divider.svg?v=impact" width="100%" alt="" />
-
-### 🧬 TECH ARSENAL
+<img src="assets/pro/s05.svg" alt="05 Activity" width="100%" />
 
 <p align="center">
-  <img src="assets/arsenal.svg?v=impact" alt="Tech arsenal: Python, SQL, BigQuery, Airflow, PySpark, Pub/Sub, Dataflow, Cloud Composer, Cloud DLP, GCS, AWS Lambda, SQS, Docker, Terraform, OpenAI API, RAG, pgvector, n8n, FastAPI, Django, PostgreSQL, Selenium RPA, asyncio, GitHub Actions" width="100%" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=karl-vc&show_icons=true&hide_rank=true&hide_border=false&bg_color=0f151c&title_color=e6edf3&text_color=aab6c2&icon_color=5ec8e5&border_color=1f2a36&border_radius=10&custom_title=Engineering%20activity" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karl-vc&layout=compact&langs_count=6&hide_border=false&bg_color=0f151c&title_color=e6edf3&text_color=aab6c2&border_color=1f2a36&border_radius=10&custom_title=Languages" alt="Top languages" />
 </p>
 
-<img src="assets/divider.svg?v=impact" width="100%" alt="" />
+<br/>
 
-### 📡 TELEMETRY
+<img src="assets/pro/footer.svg" alt="Open to freelance and full-time roles" width="100%" />
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karl-vc&show_icons=true&hide_rank=true&count_private=true&title_color=ff2bd6&icon_color=00f0ff&text_color=f5ecff&bg_color=030007&border_color=3a0d5c&custom_title=SYSTEM%20TELEMETRY" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=karl-vc&background=030007&border=3A0D5C&ring=FF2BD6&fire=FF7A18&currStreakNum=F5ECFF&sideNums=F5ECFF&currStreakLabel=00F0FF&sideLabels=8B7AA8&dates=8B7AA8&stroke=3A0D5C" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/karl-vc/karl-vc/output/snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/karl-vc/karl-vc/output/snake-impact.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <b>Pipeline failing? Data you can't trust? An AI idea to prototype?</b><br/>
-  <a href="https://www.upwork.com/freelancers/~01a64a4438e70739ed">Open a channel on Upwork</a>: one line about it, and I'll reply with how I'd approach it.
-</p>
-
-<img src="assets/footer.svg?v=impact" width="100%" alt="Signal end" />
-
-<!-- All artwork is generated by scripts/build_assets.py -->
+<!-- Artwork: scripts/build_pro.py (self-contained SVG, no external images). -->
