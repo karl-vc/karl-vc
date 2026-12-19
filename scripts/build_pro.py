@@ -408,8 +408,8 @@ def footer():
     W, H = 1200, 56
     b = [f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="8" fill="{BG}" stroke="{LINE}"/>']
     b.append(label(22, 33, "VISHUL CHAUHAN  ·  DATA & AI ENGINEER", 10.5, MUTED, ls=2))
-    b.append(status_dot(W - 256, 29, AMBER, 3))
-    b.append(label(W - 22, 33, "OPEN TO FREELANCE & FULL-TIME", 10.5, SUB, "end", 2))
+    b.append(status_dot(W - 22 - 290 - 14, 29, AMBER, 3))
+    b.append(f'<text x="{W - 22 - 290}" y="33" font-family="{MONO}" font-size="10.5" font-weight="600" fill="{SUB}" textLength="290" lengthAdjust="spacing">OPEN TO FREELANCE &amp; FULL-TIME</text>')
     return svg(W, H, "".join(b), "Open to freelance and full-time roles")
 
 
@@ -424,7 +424,6 @@ def main():
         "s02.svg": section("02", "How I build", "GCP REFERENCE DESIGN"),
         "s03.svg": section("03", "Selected work", "OPEN SOURCE · TESTED · CI"),
         "s04.svg": section("04", "Toolkit", "DAILY DRIVERS"),
-        "s05.svg": section("05", "Activity", "GITHUB"),
     }
     for p in PROJECTS:
         files[f"card-{p[0]}.svg"] = card(*p)
